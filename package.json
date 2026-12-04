@@ -1,0 +1,26 @@
+{
+  "name": "myown",
+  "version": "1.0.0",
+  "description": "AA Ojoshede Graphic Designer — Professional landing page",
+  "license": "ISC",
+  "author": "AA Ojoshede",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.6.0",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
